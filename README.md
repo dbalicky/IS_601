@@ -27,3 +27,9 @@ initializes a git repository
 
 touch <file>
 creates an empty file
+
+vi <file>
+opens the file in a built in text editor
+:q quits the editor with saving
+:w saves the changes to the file
+:wq saves and quits the editor
