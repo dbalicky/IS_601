@@ -59,3 +59,6 @@ use with no arguments to display all branches
 git switch <branch>
 switch to specified branch
 use with -c to create and switch to a new branch
+
+git merge <branch>
+merges the specified branch with the current branch
