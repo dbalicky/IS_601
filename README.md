@@ -33,3 +33,6 @@ opens the file in a built in text editor
 :q quits the editor with saving
 :w saves the changes to the file
 :wq saves and quits the editor
+
+git status
+shows the state of the current directory
