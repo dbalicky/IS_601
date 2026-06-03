@@ -36,3 +36,6 @@ opens the file in a built in text editor
 
 git status
 shows the state of the current directory
+
+git add <file>
+stages a file for the next commit
