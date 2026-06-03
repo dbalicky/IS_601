@@ -49,3 +49,9 @@ links the git repository with a remote repository in github using a shorter name
 
 git push -u <name> <branch>
 uploads the committed changes of specified branch to name used during remote add into github repository
+
+git branch <branch>
+creates the specified branch
+use with -d to delete a specified branch
+use with -m to move or rename branch
+use with no arguments to show list of current branches
