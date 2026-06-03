@@ -1,0 +1,5 @@
+cd <directory>
+
+changes the current working directory to the specified directory
+
+cd .. changes to the parent of the current directory
