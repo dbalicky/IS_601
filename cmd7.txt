@@ -1,0 +1,5 @@
+rm <file>
+
+deletes the specified file
+
+use with -rf to force delete directory
