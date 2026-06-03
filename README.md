@@ -1,0 +1,29 @@
+ls
+lists the contents of a directory
+
+more <file>
+lists the contents of a specified file
+
+mkdir <directory>
+makes a specified directory
+
+mv <directory> <directory>
+moves the first specified directory into the second specified directory
+can also be used to rename the directory
+
+pwd
+prints the current working directory
+
+cd <directory>
+changes the current working directory to the specified directory
+cd .. changes to the parent of the current directory
+
+rm <file>
+deletes the specified file
+use with -rf to force delete directory
+
+git init
+initializes a git repository
+
+touch <file>
+creates an empty file
