@@ -46,3 +46,6 @@ use with -m to save with a message
 
 git remote add <name> <url>
 links the git repository with a remote repository in github using a shorter name to be used instead of entire url
+
+git push -u <name> <branch>
+uploads the committed changes of specified branch to name used during remote add into github repository
