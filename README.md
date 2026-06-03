@@ -39,3 +39,7 @@ shows the state of the current directory
 
 git add <file>
 stages a file for the next commit
+
+git commit
+captures a snapshot of currently staged changes and saves to repository history
+use with -m to save with a message
