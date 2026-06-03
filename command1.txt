@@ -1,0 +1,3 @@
+ls
+
+lists the contents of a directory
