@@ -1,4 +1,0 @@
-mkdir <directory>
-
-makes a specified directory
-

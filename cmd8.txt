@@ -1,3 +1,0 @@
-git init
-
-initializes a git repository

@@ -1,5 +1,0 @@
-mv <directory> <directory>
-
-moves the first specified directory into the second specified directory
-
-can also be used to rename the directory
